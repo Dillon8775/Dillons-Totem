@@ -8,6 +8,8 @@
     <hr><br>
     <img alt = "The Totem" width = 500 src="https://cdn.modrinth.com/data/cached_images/2b7f369e69bf1050ee8cd332a9bd0309d58594bc_0.webp">
     <hr>
+    Replaces the Totem of Undying texture with Dillon's old happy-faced skin!
+    <hr>
 </div>
 
 Created by Dillon8775.
